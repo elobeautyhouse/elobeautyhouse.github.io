@@ -27,8 +27,8 @@ const DATI = {
     hero: "foto/fotohero.jpg",
     centro: "foto/centro.jpg",
     centro2: "foto/dettaglio.jpg",
-    consuelo: "foto/consuelo.jpg",
-    giada: "foto/giada.jpg"
+    consuelo: "foto/consuelo.jpeg",
+    giada: "foto/giada.jpeg"
   },
 
   galleria: [
